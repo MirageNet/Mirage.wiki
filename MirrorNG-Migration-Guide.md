@@ -12,6 +12,9 @@ This is a WIP guide to assist in moving from Mirror to MirrorNG. It is not a ste
 [ServerCallback] =  [Server(error = false)]  
 
 **Renames:**  
+
+ClientScene.localPlayer = NetworkClient.LocalPlayer  
+ClientScene.ready = NetworkClient.Connection.IsReady  
 NetworkIdentity.assetId = NetworkIdentity.AssetId  
 NetworkIdentity.netId = NetworkIdentity.NetId  
 NetworkIdentity.connectionToClient = NetworkIdentity.ConnectionToClient  
@@ -23,6 +26,7 @@ NetworkBehaviour.netId = NetworkBehaviour.NetId
 NetworkBehaviour.isClientOnly = NetworkBehaviour.IsClientOnly  
 NetworkBehaviour.islocalPlayer = NetworkBehaviour.IsLocalPlayer  
 NetworkConnection.isReady = NetworkConnection.IsReady  
+NetworkConnection.identity = NetworkConnection.Identity  
 NetworkServer.active = NetworkServer.Active  
 NetworkServer.localConnection = NetworkServer.LocalConnection  
 NetworkClient.connection = NetworkClient.Connection  
