@@ -30,3 +30,8 @@ NetworkConnection.identity = NetworkConnection.Identity
 NetworkServer.active = NetworkServer.Active  
 NetworkServer.localConnection = NetworkServer.LocalConnection  
 NetworkClient.connection = NetworkClient.Connection  
+
+**How to quickly add a NetworkManager:**  
+Right Click Heirarchy > Network > NetworkManager  
+
+**Example scenes can be added via Package Manager**
